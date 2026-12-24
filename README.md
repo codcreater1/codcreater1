@@ -107,11 +107,11 @@
 <!--ACTIVITY:START-->
 | Repo | Commit | Date |
 |---|---|---|
-| [`reply-guard`](https://github.com/codcreater1/reply-guard) | PR merged: Check support replies against the order record | 2026-12-23 |
-| [`reply-guard`](https://github.com/codcreater1/reply-guard) | PR merged: Evaluation and non-LLM baselines | 2026-12-23 |
-| [`reply-guard`](https://github.com/codcreater1/reply-guard) | PR merged: Synthetic dataset and challenge set | 2026-12-23 |
-| [`reply-guard`](https://github.com/codcreater1/reply-guard) | PR merged: Design and project scaffold | 2026-12-23 |
-| [`OpsPulse-AI-Autonomous-Incident-Response-RCA-Agent`](https://github.com/codcreater1/OpsPulse-AI-Autonomous-Incident-Response-RCA-Agent) | PR merged: Give the model one more attempt when its patch fails in the  | 2026-12-16 |
+| [`reply-guard`](https://github.com/codcreater1/reply-guard) | PR merged: Compare tuning with examples in the prompt | 2026-12-24 |
+| [`reply-guard`](https://github.com/codcreater1/reply-guard) | PR merged: First LoRA adapter: results and error analysis | 2026-12-24 |
+| [`reply-guard`](https://github.com/codcreater1/reply-guard) | PR merged: Fix ambiguous wording for cancelled orders in the test data | 2026-12-24 |
+| [`reply-guard`](https://github.com/codcreater1/reply-guard) | PR merged: Recompute the published scores in CI | 2026-12-24 |
+| [`reply-guard`](https://github.com/codcreater1/reply-guard) | PR merged: List a system's mistakes sentence by sentence | 2026-12-24 |
 <!--ACTIVITY:END-->
 
 <img src="https://codcreater1.github.io/Murat-Can-Nergiz/github-snake-dark.svg" alt="Contribution snake"/>
