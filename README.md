@@ -1,104 +1,76 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Murat Can Nergiz" width="100%"/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/3d/banner-dark.svg"><img src="assets/3d/banner-light.svg" alt="Murat Can Nergiz, computer engineering student in Warsaw. AI that is checked before it acts." width="100%"></picture>
 
-<h2>Murat Can Nergiz</h2>
-<b>Computer Engineering Student · Backend &amp; AI Developer</b>
-
-<br/>
-
-<a href="mailto:muratcannergiz0@gmail.com"><img src="https://img.shields.io/badge/muratcannergiz0%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<img src="https://img.shields.io/github/followers/codcreater1?style=for-the-badge&logo=github&color=0ea5e9" alt="Followers"/>
-
-<br/><br/>
-
-<img src="assets/terminal.svg" alt="terminal" width="82%"/>
+<a href="https://www.linkedin.com/in/murat-can-nergiz-612471317/"><img src="https://img.shields.io/badge/LinkedIn-Murat_Can_Nergiz-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
+<a href="mailto:muratcannergiz0@gmail.com"><img src="https://img.shields.io/badge/Email-muratcannergiz0%40gmail.com-1f62b0?style=for-the-badge" alt="Email"/></a>
 
 </div>
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+One idea runs through my projects: **a model may suggest, but something checkable decides.** That can be a
+gate in the code, a measurement, or a person who has to approve.
 
-<div align="center"><img src="assets/h-stack.svg" width="100%" alt="Tech Arsenal"/></div>
+I study computer engineering and am looking for a **junior AI engineer** role.
 
-<img src="assets/marquee.svg" width="100%" alt="Python · FastAPI · LangGraph · React · C++ · Solidity · Docker · n8n · PostgreSQL"/>
-
-<img src="assets/divider.svg" width="100%" alt=""/>
-
-<div align="center"><img src="assets/h-projects.svg" width="100%" alt="Featured Projects"/></div>
+## Selected work
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🤖 <a href="https://github.com/codcreater1/agentic-internship-coordinator">Agentic Internship Coordinator</a></h3>
-      <p>AI-powered CV screening and internship coordination with automated workflows.</p>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-      <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square"/>
-      <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white"/>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🛡️ <a href="https://github.com/codcreater1/ai-code-analyzer">AI Code Analyzer</a></h3>
-      <p>Multi-language static analyzer with SAST, OWASP &amp; CWE checks and AI-powered fix suggestions.</p>
-      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-      <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📚 <a href="https://github.com/codcreater1/ata-rag">ATA RAG</a></h3>
-      <p>RAG pipeline with vector search and LLM observability.</p>
-      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-      <img src="https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white"/>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🧠 <a href="https://github.com/codcreater1/agent-assignment">Task Execution AI Agent</a></h3>
-      <p>Plans subtasks, asks clarifying questions, calls tools and recovers from errors.</p>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Groq-F55036?style=flat-square"/>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🚨 <a href="https://github.com/codcreater1/OpsPulse-AI-Autonomous-Incident-Response-RCA-Agent">OpsPulse AI</a></h3>
-      <p>Incident investigation &amp; root-cause analysis agent with a deterministic quality gate and human-approved GitHub remediation.</p>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-      <img src="https://img.shields.io/badge/LLM_Agent-7c3aed?style=flat-square"/>
-      <img src="https://img.shields.io/badge/CI-passing-22c55e?style=flat-square"/>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎓 <a href="https://github.com/codcreater1/Internship-report-reviewer">Internship Report Reviewer</a></h3>
-      <p>Checks internship PDFs, tells students what to fix, and issues a signed certificate only on coordinator approval.</p>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📏 <a href="https://github.com/codcreater1/AI-Evaluation">AI Evaluation Platform</a></h3>
-      <p>Reusable evaluation infrastructure for AI apps, built on Langfuse and wired to real deployed systems.</p>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Langfuse-0A0A0A?style=flat-square"/>
-    </td>
-    <td width="50%" valign="top">
-      <h3>⌨️ <a href="https://github.com/codcreater1/Termainal-Todo-App">Terminal Todo App</a></h3>
-      <p>Fast, minimal task manager that lives in the terminal.</p>
-      <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white"/>
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+<div align="center"><a href="https://github.com/codcreater1/reply-guard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/3d/reply-guard-dark.svg"><img src="assets/3d/reply-guard-light.svg" alt="" width="78%"></picture></a></div>
+<h3><a href="https://github.com/codcreater1/reply-guard">Reply Guard</a></h3>
+
+A small model that catches support-bot replies contradicting the order record. Trained on a laptop, with the <b>LoRA layer and training loop written from scratch</b>: F1 went from <b>0.06 to 0.72</b> on unseen sentence patterns. Two large hosted models still beat it, and the README shows where and why.
+
+<sub>LoRA · MLX · Qwen2.5-1.5B · bootstrap intervals</sub>
+</td>
+<td width="50%" valign="top">
+<div align="center"><a href="https://github.com/codcreater1/OpsPulse-AI-Autonomous-Incident-Response-RCA-Agent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/3d/opspulse-dark.svg"><img src="assets/3d/opspulse-light.svg" alt="" width="78%"></picture></a></div>
+<h3><a href="https://github.com/codcreater1/OpsPulse-AI-Autonomous-Incident-Response-RCA-Agent">OpsPulse AI</a></h3>
+
+Finds the root cause of a crash from its trace and the source code. Quotes must appear <b>word for word in the code</b> and the patch must apply, or the model has to try again. A draft pull request opens only after a person approves, and it never merges.
+
+<sub>LLM agent · quality gate · human approval</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<div align="center"><a href="https://github.com/codcreater1/ata-rag"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/3d/ata-rag-dark.svg"><img src="assets/3d/ata-rag-light.svg" alt="" width="78%"></picture></a></div>
+<h3><a href="https://github.com/codcreater1/ata-rag">ATA RAG</a></h3>
+
+Answers questions about a university in four languages and links its sources. Vector search and BM25 are combined, so both meaning and exact terms count. When the match is weak, it <b>says that it found nothing</b> instead of guessing.
+
+<sub>FastAPI · pgvector · BM25 · Gemini · Langfuse</sub>
+</td>
+<td width="50%" valign="top">
+<div align="center"><a href="https://github.com/codcreater1/AI-Evaluation"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/3d/ai-evaluation-dark.svg"><img src="assets/3d/ai-evaluation-light.svg" alt="" width="78%"></picture></a></div>
+<h3><a href="https://github.com/codcreater1/AI-Evaluation">AI Evaluation Platform</a></h3>
+
+Evaluation that several AI applications can share, built on Langfuse. It is connected to <b>two deployed systems</b>, the RAG assistant above and an internship workflow, and records baseline numbers for both.
+
+<sub>Python · Langfuse · datasets and evaluators</sub>
+</td>
+</tr>
 </table>
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+**More projects**
 
-<div align="center"><img src="assets/h-stats.svg" width="100%" alt="Stats and Activity"/>
+- [Gated Video Pipeline](https://github.com/codcreater1/gated-video-pipeline): automates video production and leaves the decision to publish to a person
+- [Internship Report Reviewer](https://github.com/codcreater1/Internship-report-reviewer): countable checks decide, the model only reads and asks questions
+- [Agentic Internship Coordinator](https://github.com/codcreater1/agentic-internship-coordinator): screens applications with a LangGraph workflow
+- [Task Execution Agent](https://github.com/codcreater1/agent-assignment): plans steps, asks when something is unclear, calls tools
+- [Vision Tracker](https://github.com/codcreater1/vision-tracker): face and hand tracking from a webcam in real time
+- [AI Code Analyzer](https://github.com/codcreater1/ai-code-analyzer): static checks for quality and security problems in six languages
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=codcreater1&show_icons=true&theme=tokyonight&count_private=true&hide_border=true" alt="GitHub Stats"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=codcreater1&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+## What I work with
 
-<img src="https://streak-stats.demolab.com?user=codcreater1&theme=tokyonight&hide_border=true" alt="Streak"/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/3d/stack-dark.svg"><img src="assets/3d/stack-light.svg" alt="Models: LoRA fine-tuning, MLX, RAG, LangGraph agents. Evaluation: Langfuse, own metrics, bootstrap intervals, pytest. Backend: Python, FastAPI, PostgreSQL with pgvector. Delivery: Docker, GitHub Actions, n8n." width="100%"></picture>
 
+Also: React, JavaScript and C++.
+
+## Activity
+
+<div align="center">
 
 <img src="https://raw.githubusercontent.com/codcreater1/codcreater1/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph"/>
 
@@ -115,18 +87,6 @@
 <!--ACTIVITY:END-->
 
 <img src="https://codcreater1.github.io/Murat-Can-Nergiz/github-snake-dark.svg" alt="Contribution snake"/>
-</div>
-
-<img src="assets/divider.svg" width="100%" alt=""/>
-
-<div align="center"><img src="assets/h-connect.svg" width="100%" alt="Let's Connect"/>
-
-<a href="https://www.linkedin.com/in/murat-can-nergiz-612471317/"><img src="https://img.shields.io/badge/LinkedIn-Murat_Can_Nergiz-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:muratcannergiz0@gmail.com"><img src="https://img.shields.io/badge/muratcannergiz0%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://github.com/codcreater1"><img src="https://img.shields.io/badge/GitHub-codcreater1-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-
-<br/><br/>
-<sub>⭐ If you like something here, drop a star — it keeps the coffee flowing ☕</sub>
 </div>
 
 <!-- last-active: 2026-07-31 -->
