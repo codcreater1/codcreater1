@@ -79,11 +79,11 @@ Also: React, JavaScript and C++.
 <!--ACTIVITY:START-->
 | Repo | Commit | Date |
 |---|---|---|
-| [`reply-guard`](https://github.com/codcreater1/reply-guard) | PR merged: Compare tuning with examples in the prompt | 2026-12-24 |
-| [`reply-guard`](https://github.com/codcreater1/reply-guard) | PR merged: First LoRA adapter: results and error analysis | 2026-12-24 |
-| [`reply-guard`](https://github.com/codcreater1/reply-guard) | PR merged: Fix ambiguous wording for cancelled orders in the test data | 2026-12-24 |
-| [`reply-guard`](https://github.com/codcreater1/reply-guard) | PR merged: Recompute the published scores in CI | 2026-12-24 |
-| [`reply-guard`](https://github.com/codcreater1/reply-guard) | PR merged: List a system's mistakes sentence by sentence | 2026-12-24 |
+| [`AI-Evaluation`](https://github.com/codcreater1/AI-Evaluation) | PR merged: README: results of December next to September | 2026-12-25 |
+| [`AI-Evaluation`](https://github.com/codcreater1/AI-Evaluation) | PR merged: Fix the evaluation gate: expired test dates and the missing  | 2026-12-25 |
+| [`AI-Evaluation`](https://github.com/codcreater1/AI-Evaluation) | PR merged: README: one cube per test case, and what the misses mean | 2026-12-25 |
+| [`OpsPulse-AI-Autonomous-Incident-Response-RCA-Agent`](https://github.com/codcreater1/OpsPulse-AI-Autonomous-Incident-Response-RCA-Agent) | PR merged: README: 3D overview and measured results up front | 2026-12-25 |
+| [`agentic-internship-coordinator`](https://github.com/codcreater1/agentic-internship-coordinator) | PR merged: README: 3D overview and who decides what | 2026-12-25 |
 <!--ACTIVITY:END-->
 
 <img src="https://codcreater1.github.io/Murat-Can-Nergiz/github-snake-dark.svg" alt="Contribution snake"/>
