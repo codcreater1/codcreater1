@@ -20,7 +20,7 @@ I study computer engineering and am looking for a **junior AI engineer** role.
 <div align="center"><a href="https://github.com/codcreater1/reply-guard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/3d/reply-guard-dark.svg"><img src="assets/3d/reply-guard-light.svg" alt="" width="78%"></picture></a></div>
 <h3><a href="https://github.com/codcreater1/reply-guard">Reply Guard</a></h3>
 
-A small model that catches support-bot replies contradicting the order record. I trained it on a laptop with a <b>LoRA layer and training loop written from scratch</b>: F1 went from <b>0.06 to 0.72</b> on unseen sentence patterns. Two large hosted models still beat it, and the README shows where and why.
+A small model that catches support-bot replies contradicting the order record. Trained on a laptop, with the <b>LoRA layer and training loop written from scratch</b>: F1 went from <b>0.06 to 0.72</b> on unseen sentence patterns. Two large hosted models still beat it, and the README shows where and why.
 
 <sub>LoRA · MLX · Qwen2.5-1.5B · bootstrap intervals</sub>
 </td>
