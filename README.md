@@ -12,52 +12,72 @@ gate in the code, a measurement, or a person who has to approve.
 
 I study computer engineering and am looking for a **junior AI engineer** role.
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/3d/numbers-dark.svg"><img src="assets/3d/numbers-light.svg" alt="Reply Guard: F1 from 0.06 to 0.72 after training, on unseen sentence patterns. AI Evaluation: 152 test cases for two systems run in CI. OpsPulse: 21 of 21 quotes exist in the code, on held-out cases. ATA RAG: answers in 4 languages link their sources." width="100%"></picture>
+
+<div align="center"><sub>Where each number comes from, and what it does not prove, is in the README of the project.</sub></div>
+
 ## Selected work
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<div align="center"><a href="https://github.com/codcreater1/reply-guard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/3d/reply-guard-dark.svg"><img src="assets/3d/reply-guard-light.svg" alt="" width="78%"></picture></a></div>
+<a href="https://github.com/codcreater1/reply-guard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/3d/card-reply-guard-dark.svg"><img src="assets/3d/card-reply-guard-light.svg" alt="" width="100%"></picture></a>
 <h3><a href="https://github.com/codcreater1/reply-guard">Reply Guard</a></h3>
 
-A small model that catches support-bot replies contradicting the order record. Trained on a laptop, with the <b>LoRA layer and training loop written from scratch</b>: F1 went from <b>0.06 to 0.72</b> on unseen sentence patterns. Two large hosted models still beat it, and the README shows where and why.
+A small model that catches support-bot replies contradicting the order record. Trained on a laptop, with the <b>LoRA layer and training loop written from scratch</b>. Two large hosted models still beat it, and the README shows where and why.
 
 <sub>LoRA · MLX · Qwen2.5-1.5B · bootstrap intervals</sub>
 </td>
 <td width="50%" valign="top">
-<div align="center"><a href="https://github.com/codcreater1/OpsPulse-AI-Autonomous-Incident-Response-RCA-Agent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/3d/opspulse-dark.svg"><img src="assets/3d/opspulse-light.svg" alt="" width="78%"></picture></a></div>
+<a href="https://github.com/codcreater1/OpsPulse-AI-Autonomous-Incident-Response-RCA-Agent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/3d/card-opspulse-dark.svg"><img src="assets/3d/card-opspulse-light.svg" alt="" width="100%"></picture></a>
 <h3><a href="https://github.com/codcreater1/OpsPulse-AI-Autonomous-Incident-Response-RCA-Agent">OpsPulse AI</a></h3>
 
-Finds the root cause of a crash from its trace and the source code. Quotes must appear <b>word for word in the code</b> and the patch must apply, or the model has to try again. A draft pull request opens only after a person approves, and it never merges.
+Finds the root cause of a crash and proposes a patch. Every quote must appear <b>word for word in the code</b>, or the model has to try again. A third of the accepted patches still failed the real test, so a person decides.
 
 <sub>LLM agent · quality gate · human approval</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<div align="center"><a href="https://github.com/codcreater1/ata-rag"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/3d/ata-rag-dark.svg"><img src="assets/3d/ata-rag-light.svg" alt="" width="78%"></picture></a></div>
+<a href="https://github.com/codcreater1/ata-rag"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/3d/card-ata-rag-dark.svg"><img src="assets/3d/card-ata-rag-light.svg" alt="" width="100%"></picture></a>
 <h3><a href="https://github.com/codcreater1/ata-rag">ATA RAG</a></h3>
 
-Answers questions about a university in four languages and links its sources. Vector search and BM25 are combined, so both meaning and exact terms count. When the match is weak, it <b>says that it found nothing</b> instead of guessing.
+Answers questions about a university and links its sources. Vector search and BM25 are combined, so both meaning and exact terms count. When the match is weak, it <b>says that it found nothing</b> instead of guessing.
 
 <sub>FastAPI · pgvector · BM25 · Gemini · Langfuse</sub>
 </td>
 <td width="50%" valign="top">
-<div align="center"><a href="https://github.com/codcreater1/AI-Evaluation"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/3d/ai-evaluation-dark.svg"><img src="assets/3d/ai-evaluation-light.svg" alt="" width="78%"></picture></a></div>
+<a href="https://github.com/codcreater1/AI-Evaluation"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/3d/card-ai-evaluation-dark.svg"><img src="assets/3d/card-ai-evaluation-light.svg" alt="" width="100%"></picture></a>
 <h3><a href="https://github.com/codcreater1/AI-Evaluation">AI Evaluation Platform</a></h3>
 
-Evaluation that several AI applications can share, built on Langfuse. It is connected to <b>two deployed systems</b>, the RAG assistant above and an internship workflow, and records baseline numbers for both.
+Asks two AI systems the same questions again and again, and turns a pull request red when they get worse. Every miss is traced, because <b>some were the model's fault and some the test's own</b>.
 
-<sub>Python · Langfuse · datasets and evaluators</sub>
+<sub>Python · GitHub Actions · Langfuse</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/codcreater1/gated-video-pipeline"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/3d/card-gated-video-dark.svg"><img src="assets/3d/card-gated-video-light.svg" alt="" width="100%"></picture></a>
+<h3><a href="https://github.com/codcreater1/gated-video-pipeline">Gated Video Pipeline</a></h3>
+
+Turns an idea into a finished children's video. Gates stop a film that comes too soon, costs too much or looks too much like the last 50, and <b>only a person can publish it</b>.
+
+<sub>Python · FastAPI · n8n · Remotion</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/codcreater1/agentic-internship-coordinator"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/3d/card-coordinator-dark.svg"><img src="assets/3d/card-coordinator-light.svg" alt="" width="100%"></picture></a>
+<h3><a href="https://github.com/codcreater1/agentic-internship-coordinator">Agentic Internship Coordinator</a></h3>
+
+Sorts internship applications into four outcomes. The model gives a score, <b>ordinary code decides</b>. When the model is down, the case waits for a person instead of being rejected.
+
+<sub>LangGraph · FastAPI · React · n8n</sub>
 </td>
 </tr>
 </table>
 
 **More projects**
 
-- [Gated Video Pipeline](https://github.com/codcreater1/gated-video-pipeline): automates video production and leaves the decision to publish to a person
 - [Internship Report Reviewer](https://github.com/codcreater1/Internship-report-reviewer): countable checks decide, the model only reads and asks questions
-- [Agentic Internship Coordinator](https://github.com/codcreater1/agentic-internship-coordinator): screens applications with a LangGraph workflow
 - [Task Execution Agent](https://github.com/codcreater1/agent-assignment): plans steps, asks when something is unclear, calls tools
 - [Vision Tracker](https://github.com/codcreater1/vision-tracker): face and hand tracking from a webcam in real time
 - [AI Code Analyzer](https://github.com/codcreater1/ai-code-analyzer): static checks for quality and security problems in six languages

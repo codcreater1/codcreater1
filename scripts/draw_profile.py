@@ -1,4 +1,4 @@
-"""Draw the 3D figures of the profile page: python3 scripts/draw_profile.py
+"""Draw the banner and the tool stack of the profile page: python3 scripts/draw_profile.py
 
 Plain animated SVG in a light and a dark version, no dependencies.
 """
@@ -240,24 +240,6 @@ def banner(t):
     return svg(width, height, label, "\n".join(parts), STYLE)
 
 
-# --- Small pictures for the project table ---------------------------------------------------
-
-ICONS = {"reply-guard": gate, "opspulse": rack, "ata-rag": books, "ai-evaluation": bars}
-
-
-def icon(t, draw):
-    s = Scene((210, 186))
-    body = (
-        '<defs><radialGradient id="glow">'
-        f'<stop stop-color="{t["glow"]}"/><stop offset="1" stop-color="{t["glow"]}" stop-opacity="0"/>'
-        "</radialGradient></defs>"
-        '<ellipse cx="210" cy="180" rx="200" ry="105" fill="url(#glow)" opacity=".55"/>'
-        + s.box((-2.2, 2.2), (-2.2, 2.2), (-0.35, 0), t["board"])
-        + draw(s, 0, 0)
-    )
-    return svg(420, 285, "", body, STYLE)
-
-
 # --- What I work with -----------------------------------------------------------------------
 
 LAYERS = [
@@ -306,6 +288,4 @@ if __name__ == "__main__":
     for name, theme in THEMES.items():
         (OUT / f"banner-{name}.svg").write_text(banner(theme), encoding="utf-8")
         (OUT / f"stack-{name}.svg").write_text(stack(theme), encoding="utf-8")
-        for project, draw in ICONS.items():
-            (OUT / f"{project}-{name}.svg").write_text(icon(theme, draw), encoding="utf-8")
     print(*sorted(p.name for p in OUT.iterdir()))
