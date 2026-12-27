@@ -99,11 +99,11 @@ Also: React, JavaScript and C++.
 <!--ACTIVITY:START-->
 | Repo | Commit | Date |
 |---|---|---|
-| [`AI-Evaluation`](https://github.com/codcreater1/AI-Evaluation) | PR merged: README: results of December next to September | 2026-12-25 |
-| [`AI-Evaluation`](https://github.com/codcreater1/AI-Evaluation) | PR merged: Fix the evaluation gate: expired test dates and the missing  | 2026-12-25 |
-| [`AI-Evaluation`](https://github.com/codcreater1/AI-Evaluation) | PR merged: README: one cube per test case, and what the misses mean | 2026-12-25 |
-| [`OpsPulse-AI-Autonomous-Incident-Response-RCA-Agent`](https://github.com/codcreater1/OpsPulse-AI-Autonomous-Incident-Response-RCA-Agent) | PR merged: README: 3D overview and measured results up front | 2026-12-25 |
-| [`agentic-internship-coordinator`](https://github.com/codcreater1/agentic-internship-coordinator) | PR merged: README: 3D overview and who decides what | 2026-12-25 |
+| [`kosu-app`](https://github.com/codcreater1/kosu-app) | PR merged: Güvercin karakteri ve uygulama simgesi | 2026-12-27 |
+| [`kosu-app`](https://github.com/codcreater1/kosu-app) | PR merged: Koşu GIF'i ve videosu | 2026-12-27 |
+| [`kosu-app`](https://github.com/codcreater1/kosu-app) | PR merged: Rozetler, eşyalar ve kutlamalar | 2026-12-27 |
+| [`kosu-app`](https://github.com/codcreater1/kosu-app) | PR merged: Koşu geçmişi, istatistikler ve ayarlar | 2026-12-27 |
+| [`kosu-app`](https://github.com/codcreater1/kosu-app) | PR merged: 3D turda kabarık binalar | 2026-12-27 |
 <!--ACTIVITY:END-->
 
 <img src="https://codcreater1.github.io/Murat-Can-Nergiz/github-snake-dark.svg" alt="Contribution snake"/>
