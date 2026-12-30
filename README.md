@@ -99,11 +99,11 @@ Also: React, JavaScript and C++.
 <!--ACTIVITY:START-->
 | Repo | Commit | Date |
 |---|---|---|
+| [`AI-Evaluation`](https://github.com/codcreater1/AI-Evaluation) | PR merged: Dataset v4: correct two wrong expectations | 2026-12-30 |
+| [`AI-Evaluation`](https://github.com/codcreater1/AI-Evaluation) | PR merged: Stop scoring a different format as a missing fact | 2026-12-30 |
 | [`kosu-app`](https://github.com/codcreater1/kosu-app) | PR merged: Güvercin karakteri ve uygulama simgesi | 2026-12-27 |
 | [`kosu-app`](https://github.com/codcreater1/kosu-app) | PR merged: Koşu GIF'i ve videosu | 2026-12-27 |
 | [`kosu-app`](https://github.com/codcreater1/kosu-app) | PR merged: Rozetler, eşyalar ve kutlamalar | 2026-12-27 |
-| [`kosu-app`](https://github.com/codcreater1/kosu-app) | PR merged: Koşu geçmişi, istatistikler ve ayarlar | 2026-12-27 |
-| [`kosu-app`](https://github.com/codcreater1/kosu-app) | PR merged: 3D turda kabarık binalar | 2026-12-27 |
 <!--ACTIVITY:END-->
 
 <img src="https://codcreater1.github.io/Murat-Can-Nergiz/github-snake-dark.svg" alt="Contribution snake"/>
